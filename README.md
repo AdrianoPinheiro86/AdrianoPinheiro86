@@ -1,19 +1,23 @@
-Welcome to my profile on Github 
+### Olá! Eu sou o Adriano Martins
 
-<div align="center">
-  <a href="https://github.com/AdrianoPinheiro86">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AdrianoPinheiro86&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+**Database Administrator (DBA)** com foco em **PostgreSQL** e **SQL Server**, atuando em estabilidade, performance, organização de dados, automação com Python e documentação técnica.
 
+<div align="left">
+  <img alt="PostgreSQL" height="38" width="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
+  <img alt="Microsoft SQL Server" height="38" width="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" />
+  <img alt="Python" height="38" width="46" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />
+  <img alt="Linux" height="38" width="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
 </div>
-  
-<div style="display: inline_block"><br>
- <img align="center" alt="Adriano-Mysql" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />
-  <img align="center" alt="Adriano-PG" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-  <img align="center" alt="Adriano-Mysql" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />   
- <img align="center" alt="Adriano-Mysql" height="40" width="50" src="https://img.icons8.com/?size=512&id=20909&format=png" />   
-  
-     ![Snake animation](https://https://github.com/AdrianoPinheiro86/output/github-contribution-grid-snake.svg)
-</div>
-  
 
+<br>
 
+- 🐘 **PostgreSQL:** administração, análise de planos de execução, particionamento, replicação, controlo de acessos e manutenção.
+- 🟦 **SQL Server:** suporte operacional, consultas, organização de estruturas e boas práticas de base de dados.
+- ⚙️ **Automação & Observabilidade:** scripts em Python, rotinas operacionais, monitorização e documentação técnica clara.
+
+---
+
+### O que você vai encontrar por aqui
+- Scripts e consultas úteis para diagnóstico e manutenção
+- Anotações e guias práticos sobre PostgreSQL e SQL Server
+- Automações para tarefas repetitivas do dia a dia
