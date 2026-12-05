@@ -21,3 +21,11 @@
 - Scripts e consultas úteis para diagnóstico e manutenção
 - Anotações e guias práticos sobre PostgreSQL e SQL Server
 - Automações para tarefas repetitivas do dia a dia
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdrianoPinheiro86/output/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdrianoPinheiro86/output/output/github-contribution-grid-snake.svg" />
+  <img alt="Github contribution grid snake animation" src="https://raw.githubusercontent.com/AdrianoPinheiro86/output/output/github-contribution-grid-snake-dark.svg" />
+</picture>
